@@ -22,6 +22,9 @@
   .get .button { display: inline-block; background: #2f7a0c; color: #ffffff; border-radius: 12px; padding: 10px 20px; margin-bottom: 8px; text-decoration: none; }
   dt { font-weight: 700; margin-top: 14px; }
   dd { margin: 4px 0 0; }
+  nav { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 24px; }
+  section.lang { border-top: 2px solid var(--line); padding-top: 24px; margin-top: 40px; }
+  section.lang h2 { margin-top: 0; }
   footer { margin-top: 40px; color: var(--muted); font-size: 15px; }
 </style>
 </head>
@@ -33,6 +36,7 @@
   </header>
   <p class="tag">Read the Bible one chapter a day and explore the family of faith from Adam to Jesus. Free, with no ad networks or tracking,
     in English, Tiếng Việt and 한국어.</p>
+  <nav><a href="#en">English</a><a href="#vi">Tiếng Việt</a><a href="#ko">한국어</a></nav>
 
   <p class="get">
     <a class="button" href="https://apps.apple.com/app/id6835109612">Download on the App Store</a><br>
@@ -47,21 +51,61 @@
     Cần giúp đỡ? Xin gửi email về địa chỉ trên. · 도움이 필요하시면 위 주소로 이메일을 보내 주세요.
   </div>
 
-  <h2>Questions</h2>
-  <dl>
-    <dt>How do I get my Supporter unlock on a new phone?</dt>
-    <dd>Sign in with the same Apple ID, open <em>Settings → Become a Supporter</em> and tap <em>Restore purchase</em>.</dd>
-    <dt>My reading reminder doesn’t appear.</dt>
-    <dd>Check that notifications for BibleTree are allowed in the iPhone Settings app, then set the reminder time again
-      in BibleTree.</dd>
-    <dt>How do I add the widget?</dt>
-    <dd>Touch and hold the home screen, tap <em>Edit → Add Widget</em>, find BibleTree and add <em>Today’s reading</em>.</dd>
-    <dt>Is my reading progress saved online?</dt>
-    <dd>No. Everything stays on your phone; BibleTree collects no personal data.</dd>
-    <dt>Which Bibles does it use?</dt>
-    <dd>KJV, ASV and the World English Bible in English, the 1925 Vietnamese Bible and the 1961 Korean Revised Version
-      (성경전서 개역한글판, 대한성서공회).</dd>
-  </dl>
+  <section id="en">
+    <h2>Questions</h2>
+    <dl>
+      <dt>How do I get my Supporter unlock on a new phone?</dt>
+      <dd>Sign in with the same Apple ID, open <em>Settings → Become a Supporter</em> and tap <em>Restore purchase</em>.</dd>
+      <dt>My reading reminder doesn’t appear.</dt>
+      <dd>Check that notifications for BibleTree are allowed in the iPhone Settings app, then set the reminder time again
+        in BibleTree.</dd>
+      <dt>How do I add the widget?</dt>
+      <dd>Touch and hold the home screen, tap <em>Edit → Add Widget</em>, find BibleTree and add <em>Today’s reading</em>.</dd>
+      <dt>Is my reading progress saved online?</dt>
+      <dd>No. Everything stays on your phone; BibleTree collects no personal data.</dd>
+      <dt>Which Bibles does it use?</dt>
+      <dd>KJV, ASV and the World English Bible in English, the 1925 Vietnamese Bible and the 1961 Korean Revised Version
+        (성경전서 개역한글판, 대한성서공회).</dd>
+    </dl>
+  </section>
+
+  <section id="vi" class="lang" lang="vi">
+    <h2>Câu hỏi thường gặp</h2>
+    <dl>
+      <dt>Làm sao để mở khóa lại gói Người ủng hộ trên điện thoại mới?</dt>
+      <dd>Đăng nhập bằng cùng Apple ID, mở <em>Cài đặt → Trở thành Người ủng hộ</em> trong BibleTree rồi chạm <em>Khôi
+        phục giao dịch</em>.</dd>
+      <dt>Lời nhắc đọc Kinh Thánh không hiện lên.</dt>
+      <dd>Hãy kiểm tra xem thông báo của BibleTree đã được cho phép trong ứng dụng Cài đặt của iPhone chưa, rồi đặt lại
+        giờ nhắc trong BibleTree.</dd>
+      <dt>Làm sao để thêm tiện ích?</dt>
+      <dd>Chạm và giữ màn hình chính, chạm <em>Sửa → Thêm tiện ích</em>, tìm BibleTree rồi thêm <em>Bài đọc hôm
+        nay</em>.</dd>
+      <dt>Tiến độ đọc của tôi có được lưu trên mạng không?</dt>
+      <dd>Không. Mọi thứ đều ở lại trên điện thoại của bạn; BibleTree không thu thập dữ liệu cá nhân nào.</dd>
+      <dt>Ứng dụng dùng những bản Kinh Thánh nào?</dt>
+      <dd>Bản KJV, ASV và World English Bible bằng tiếng Anh, bản Kinh Thánh tiếng Việt 1925 và bản tiếng Hàn
+        năm 1961 (<span lang="ko">성경전서 개역한글판, 대한성서공회</span>).</dd>
+    </dl>
+  </section>
+
+  <section id="ko" class="lang" lang="ko">
+    <h2>자주 묻는 질문</h2>
+    <dl>
+      <dt>새 휴대폰에서 후원자(Supporter) 잠금 해제를 다시 적용하려면 어떻게 하나요?</dt>
+      <dd>같은 Apple ID로 로그인한 뒤 BibleTree에서 <em>설정 → 후원자 되기</em>를 열고 <em>구매 복원</em>을 누르세요.</dd>
+      <dt>읽기 알림이 오지 않아요.</dt>
+      <dd>iPhone 설정 앱에서 BibleTree의 알림이 허용되어 있는지 확인한 다음, BibleTree에서 알림 시간을 다시 설정하세요.</dd>
+      <dt>위젯은 어떻게 추가하나요?</dt>
+      <dd>홈 화면을 길게 터치하고 <em>편집 → 위젯 추가</em>를 누른 다음, BibleTree를 찾아 <em>오늘의 읽기</em>를
+        추가하세요.</dd>
+      <dt>읽기 진도가 온라인에 저장되나요?</dt>
+      <dd>아니요. 모든 정보는 사용자의 휴대폰에만 남으며, BibleTree는 어떤 개인 정보도 수집하지 않습니다.</dd>
+      <dt>어떤 성경 번역본을 사용하나요?</dt>
+      <dd>영어는 KJV, ASV, World English Bible을, 베트남어는 1925년 베트남어 성경을, 한국어는 1961년 성경전서
+        개역한글판(대한성서공회)을 사용합니다.</dd>
+    </dl>
+  </section>
 
   <footer>
     <a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#vi">Quyền riêng tư</a> ·
